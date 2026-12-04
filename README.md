@@ -24,7 +24,7 @@ pip install flaml
 
 ## الكلمات اللي بتضيفها
 
-**895 عنصراً عربياً** (الدوال: 717، الثوابت: 178).
+**867 عنصراً عربياً** (الدوال: 693، الثوابت: 174).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -697,30 +697,6 @@ pip install flaml
 | `فلامل_تون_لوجير_كولوريد_فورماتير` | `flaml.tune.logger.ColoredFormatter` | دالة |
 | `فلامل_تون_لوجير_كولوريد_فورماتير_فورمات` | `flaml.tune.logger.ColoredFormatter.format` | دالة |
 | `فلامل_تون_وتيلس_تشويك` | `flaml.tune.utils.choice` | دالة |
-| `فلامل_فابريك_ملفلو_M_لفلو_ينتيجراتيون` | `flaml.fabric.mlflow.MLflowIntegration` | دالة |
-| `فلامل_فابريك_ملفلو_M_لفلو_ينتيجراتيون_ادوبت_تشيلدرين` | `flaml.fabric.mlflow.MLflowIntegration.adopt_children` | دالة |
-| `فلامل_فابريك_ملفلو_M_لفلو_ينتيجراتيون_انسخ_ملفلو_شغّل` | `flaml.fabric.mlflow.MLflowIntegration.copy_mlflow_run` | دالة |
-| `فلامل_فابريك_ملفلو_M_لفلو_ينتيجراتيون_بيكل_اند_سجل_اوتومل_ارتيفاكتس` | `flaml.fabric.mlflow.MLflowIntegration.pickle_and_log_automl_artifacts` | دالة |
-| `فلامل_فابريك_ملفلو_M_لفلو_ينتيجراتيون_حدّث_اوتولوج_حالة` | `flaml.fabric.mlflow.MLflowIntegration.update_autolog_state` | دالة |
-| `فلامل_فابريك_ملفلو_M_لفلو_ينتيجراتيون_ريترين` | `flaml.fabric.mlflow.MLflowIntegration.retrain` | دالة |
-| `فلامل_فابريك_ملفلو_M_لفلو_ينتيجراتيون_ريسوم_ملفلو` | `flaml.fabric.mlflow.MLflowIntegration.resume_mlflow` | دالة |
-| `فلامل_فابريك_ملفلو_M_لفلو_ينتيجراتيون_ريكورد_تريال` | `flaml.fabric.mlflow.MLflowIntegration.record_trial` | دالة |
-| `فلامل_فابريك_ملفلو_M_لفلو_ينتيجراتيون_ريكورد_حالة` | `flaml.fabric.mlflow.MLflowIntegration.record_state` | دالة |
-| `فلامل_فابريك_ملفلو_M_لفلو_ينتيجراتيون_سجل_اوتومل` | `flaml.fabric.mlflow.MLflowIntegration.log_automl` | دالة |
-| `فلامل_فابريك_ملفلو_M_لفلو_ينتيجراتيون_سجل_تون` | `flaml.fabric.mlflow.MLflowIntegration.log_tune` | دالة |
-| `فلامل_فابريك_ملفلو_M_لفلو_ينتيجراتيون_سجل_موديل` | `flaml.fabric.mlflow.MLflowIntegration.log_model` | دالة |
-| `فلامل_فابريك_ملفلو_M_لفلو_ينتيجراتيون_ضبط_بيست_تكرار` | `flaml.fabric.mlflow.MLflowIntegration.set_best_iter` | دالة |
-| `فلامل_فابريك_ملفلو_M_لفلو_ينتيجراتيون_ضبط_ملفلو_إعداد` | `flaml.fabric.mlflow.MLflowIntegration.set_mlflow_config` | دالة |
-| `فلامل_فابريك_ملفلو_M_لفلو_ينتيجراتيون_وراب_يفالواتيون_فونكتيون` | `flaml.fabric.mlflow.MLflowIntegration.wrap_evaluation_function` | دالة |
-| `فلامل_فابريك_ملفلو_جلب_ملفلو_سجل_لاتينسي` | `flaml.fabric.mlflow.get_mlflow_log_latency` | دالة |
-| `فلامل_فابريك_ملفلو_حدّث_اند_ينستال_ريكويريمينتس` | `flaml.fabric.mlflow.update_and_install_requirements` | دالة |
-| `فلامل_فابريك_ملفلو_ريجيستير_اوتومل_بيبيلين` | `flaml.fabric.mlflow.register_automl_pipeline` | دالة |
-| `فلامل_فابريك_ملفلو_ساف_جسون_دومبس` | `flaml.fabric.mlflow.safe_json_dumps` | دالة |
-| `فلامل_فابريك_ملفلو_سطّح_قاموس` | `flaml.fabric.mlflow.flatten_dict` | دالة |
-| `فلامل_فابريك_ملفلو_كونفيرت_ريكويريمينت` | `flaml.fabric.mlflow.convert_requirement` | دالة |
-| `فلامل_فابريك_ملفلو_وقت_يت` | `flaml.fabric.mlflow.time_it` | دالة |
-| `فلامل_فابريك_ملفلو_يس_اوتولوج_ينابليد` | `flaml.fabric.mlflow.is_autolog_enabled` | دالة |
-| `فلامل_فابريك_ملفلو_ينفير_سيجناتور` | `flaml.fabric.mlflow.infer_signature` | دالة |
 | `فلامل_ونلينيمل_اوتوفو_اوتو_VW` | `flaml.onlineml.autovw.AutoVW` | دالة |
 | `فلامل_ونلينيمل_اوتوفو_اوتو_VW_بريديكت` | `flaml.onlineml.autovw.AutoVW.predict` | دالة |
 | `فلامل_ونلينيمل_اوتوفو_اوتو_VW_جلب_نس_فيتور_ديم_فروم_فو_يكسامبل` | `flaml.onlineml.autovw.AutoVW.get_ns_feature_dim_from_vw_example` | دالة |
@@ -910,10 +886,6 @@ pip install flaml
 | `فلامل_تون_نتيجة_يبيسوديس_TOTAL` | `flaml.tune.result.EPISODES_TOTAL` | ثابت |
 | `فلامل_تون_نتيجة_يكسبيريمينت_TAG` | `flaml.tune.result.EXPERIMENT_TAG` | ثابت |
 | `فلامل_تون_ينكومبينت_نتيجة` | `flaml.tune.INCUMBENT_RESULT` | ثابت |
-| `فلامل_فابريك_ملفلو_IS_CLEAN_LOGS` | `flaml.fabric.mlflow.IS_CLEAN_LOGS` | ثابت |
-| `فلامل_فابريك_ملفلو_IS_رينام_CHILD_RUN` | `flaml.fabric.mlflow.IS_RENAME_CHILD_RUN` | ثابت |
-| `فلامل_فابريك_ملفلو_سيرتش_MAX_ريسولتس` | `flaml.fabric.mlflow.SEARCH_MAX_RESULTS` | ثابت |
-| `فلامل_فابريك_ملفلو_ملفلو_NUM_وركيرس` | `flaml.fabric.mlflow.MLFLOW_NUM_WORKERS` | ثابت |
 | `فلامل_ونلينيمل_اوتوفو_اوتو_VW_VW_ينتيراكتيون_ARG_NAME` | `flaml.onlineml.autovw.AutoVW.VW_INTERACTION_ARG_NAME` | ثابت |
 | `فلامل_ونلينيمل_اوتوفو_اوتو_VW_اوتوماتيك` | `flaml.onlineml.autovw.AutoVW.AUTOMATIC` | ثابت |
 | `فلامل_ونلينيمل_اوتوفو_اوتو_VW_وارمستارت_NUM` | `flaml.onlineml.autovw.AutoVW.WARMSTART_NUM` | ثابت |
